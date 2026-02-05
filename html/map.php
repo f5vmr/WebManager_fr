@@ -60,7 +60,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-    const map = L.map('map').setView([51.5074, -0.1278], 6); // London centre
+    const map = L.map('map').setView([46.8940,2.5615], 7); // London centre
 
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
